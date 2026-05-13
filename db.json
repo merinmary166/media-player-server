@@ -1,0 +1,111 @@
+{
+  "uploadVideos": [
+    {
+      "caption": "Weapons Trailer",
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BNTBhNWJjZWItYzY3NS00M2NkLThmOWYtYTlmNzBmN2UxZWFjXkEyXkFqcGc@._V1_QL75_UY281_CR18,0,190,281_.jpg",
+      "youtubeLink": "https://www.youtube.com/embed/OpThntO9ixc",
+      "id": "Nn_PARsA58Y"
+    },
+    {
+      "caption": "One Battle After Another ",
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BMzBkZmQ0NjMtNTZlMy00ZjdlLTg5ODUtYWFlNGM0YzE3MTg0XkEyXkFqcGc@._V1_.jpg",
+      "youtubeLink": "https://www.youtube.com/embed/feOQFKv2Lw4",
+      "id": "44RUFcpeLpE"
+    },
+    {
+      "caption": "Superman",
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BOGMwZGJiM2EtMzEwZC00YTYzLWIxNzYtMmJmZWNlZjgxZTMwXkEyXkFqcGc@._V1_.jpg",
+      "youtubeLink": "https://www.youtube.com/embed/Ox8ZLF6cGM0",
+      "id": "iK-1Lmv5zbo"
+    },
+    {
+      "caption": "Data Science Tutorial",
+      "imageUrl": "https://www.mygreatlearning.com/blog/wp-content/uploads/2019/09/What-is-data-science-2.jpg",
+      "youtubeLink": "https://www.youtube.com/embed/kz184QIO4ZQ",
+      "id": "RH4SLlJwEbA"
+    }
+  ],
+  "categories": [
+    {
+      "categoryName": "Trailers",
+      "allVideos": [
+        {
+          "caption": " Jurassic World: Rebirth",
+          "imageUrl": "https://m.media-amazon.com/images/M/MV5BNjg2NTcwYWQtYzk4NS00MTJhLWEzZjItMzIxNjk3YzlkYzU0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+          "youtubeLink": "https://www.youtube.com/embed/jan5CFWs9ic",
+          "id": "i3xcYfkT6Vk"
+        }
+      ],
+      "id": "ciucKFSL2i8"
+    },
+    {
+      "categoryName": "Tutorials",
+      "allVideos": [
+        {
+          "caption": "Artificial Intelligence Tutorial",
+          "imageUrl": "https://www.simplilearn.com/ice9/free_resources_article_thumb/Advantages_and_Disadvantages_of_artificial_intelligence.jpg?w=335&fit=crop&format=webp",
+          "youtubeLink": "https://www.youtube.com/embed/JMUxmLyrhSk",
+          "id": "ffLX8G2klZg"
+        }
+      ],
+      "id": "H-U_AQR-3UM"
+    },
+    {
+      "categoryName": "Music",
+      "allVideos": [
+        {
+          "caption": "Arijit Singh Hit Songs",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Arijit_Singh_performance_at_Chandigarh_2025.jpg",
+          "youtubeLink": "https://www.youtube.com/embed/YtBVI0u8L_g",
+          "id": "D1kCnbPW5R0"
+        }
+      ],
+      "id": "NQU7ZQ9E0K0"
+    }
+  ],
+  "history": [
+    {
+      "caption": "Superman",
+      "youtubeLink": "https://www.youtube.com/embed/Ox8ZLF6cGM0",
+      "timeStamp": "5/8/2026, 10:54:08 PM GMT+5:30",
+      "id": "htBgUX6lGNU"
+    },
+    {
+      "caption": "Weapons Trailer",
+      "youtubeLink": "https://www.youtube.com/embed/OpThntO9ixc",
+      "timeStamp": "5/9/2026, 8:04:21 AM GMT+5:30",
+      "id": "ni36hm88xRQ"
+    },
+    {
+      "caption": "One Battle After Another ",
+      "youtubeLink": "https://www.youtube.com/embed/feOQFKv2Lw4",
+      "timeStamp": "5/9/2026, 11:10:35 AM GMT+5:30",
+      "id": "Joxq_i0O1R8"
+    },
+    {
+      "caption": "Man of Steel",
+      "youtubeLink": "https://www.youtube.com/embed/KVu3gS7iJu4",
+      "timeStamp": "5/9/2026, 11:23:12 AM GMT+5:30",
+      "id": "lmePR4jVNKI"
+    },
+    {
+      "caption": "Dhurandhar",
+      "youtubeLink": "https://www.youtube.com/embed/rZ_e-s6VvR4",
+      "timeStamp": "5/9/2026, 11:23:18 AM GMT+5:30",
+      "id": "-AnMIykd4HU"
+    },
+    {
+      "caption": " Jurassic World: Rebirth",
+      "youtubeLink": "https://www.youtube.com/embed/jan5CFWs9ic",
+      "timeStamp": "5/9/2026, 11:23:24 AM GMT+5:30",
+      "id": "7Jywz-FqnoI"
+    },
+    {
+      "caption": "Dhurandhar",
+      "youtubeLink": "https://www.youtube.com/embed/rZ_e-s6VvR4",
+      "timeStamp": "5/13/2026, 9:50:24 AM GMT+5:30",
+      "id": "O1OprLpb-tU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
